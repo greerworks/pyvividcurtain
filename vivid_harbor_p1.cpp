@@ -1,15 +1,5 @@
 #include "vivid_harbor.h"
 
-void reverse_bits_in_byte() {
-    unsigned int source = 0b10110001u;
-    unsigned int reversed = 0u;
-    for (int bit = 0; bit < 8; ++bit) {
-        reversed = (reversed << 1) | ((source >> bit) & 1u);
-    }
-    unsigned int result = reversed;
-    (void)result;
-}
-
 void simulate_leaky_bucket() {
     const int bucket_size = 6, leak_rate = 2;
     std::vector<int> incoming = {4, 3, 5, 0, 1, 6, 2, 0, 0, 3};

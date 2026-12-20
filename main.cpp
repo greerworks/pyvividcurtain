@@ -7,8 +7,6 @@ extern "C" void gentle_compass();
 extern "C" void cedar_bridge();
 
 int main() {
-    reverse_bits_in_byte();
-    title_case_words();
     simulate_leaky_bucket();
     encode_base64_text();
     implement_stack_with_queue();

@@ -1,21 +1,5 @@
 #include "vivid_harbor.h"
 
-void title_case_words() {
-    std::string sentence = "the lord of the rings";
-    bool start_of_word = true;
-    for (char& c : sentence) {
-        if (c == ' ') {
-            start_of_word = true;
-        } else if (start_of_word && c >= 'a' && c <= 'z') {
-            c = static_cast<char>(c - 32);
-            start_of_word = false;
-        } else {
-            start_of_word = false;
-        }
-    }
-    (void)sentence.size();
-}
-
 void encode_base64_text() {
     std::string data = "Man is distinguished";
     const std::string alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
