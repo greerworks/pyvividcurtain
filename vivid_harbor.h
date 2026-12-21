@@ -11,5 +11,7 @@ void reverse_bits_in_byte();
 void title_case_words();
 void measure_squared_euclidean();
 void bit_flip();
+void sum_spiral_traversal();
+void decode_balanced_ternary();
 
 #endif

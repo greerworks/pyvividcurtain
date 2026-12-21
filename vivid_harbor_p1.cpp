@@ -63,3 +63,13 @@ void bit_flip() {
     unsigned int flipped = n ^ 0b1111u;
     (void)flipped;
 }
+
+void decode_balanced_ternary() {
+    std::string repr = "+-0+-+";
+    long long value = 0;
+    for (char c : repr) {
+        int trit = (c == '+') ? 1 : (c == '-' ? -1 : 0);
+        value = value * 3 + trit;
+    }
+    (void)value;
+}

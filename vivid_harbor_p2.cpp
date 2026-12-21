@@ -41,3 +41,20 @@ void measure_squared_euclidean() {
     long long result = squared + root;
     (void)result;
 }
+
+void sum_spiral_traversal() {
+    std::vector<std::vector<int>> m = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
+    int top = 0, bottom = 2, left = 0, right = 3;
+    long long weighted = 0;
+    int order = 1;
+    while (top <= bottom && left <= right) {
+        for (int c = left; c <= right; ++c) weighted += m[top][c] * order++;
+        top++;
+        for (int r = top; r <= bottom; ++r) weighted += m[r][right] * order++;
+        right--;
+        if (top <= bottom) { for (int c = right; c >= left; --c) weighted += m[bottom][c] * order++; bottom--; }
+        if (left <= right) { for (int r = bottom; r >= top; --r) weighted += m[r][left] * order++; left++; }
+    }
+    long long result = weighted;
+    (void)result;
+}

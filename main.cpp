@@ -14,6 +14,8 @@ int main() {
     title_case_words();
     measure_squared_euclidean();
     bit_flip();
+    sum_spiral_traversal();
+    decode_balanced_ternary();
     silver_ripple();
     still_thicket();
     gentle_compass();
