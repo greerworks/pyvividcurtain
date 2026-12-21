@@ -57,3 +57,9 @@ void title_case_words() {
     }
     (void)sentence.size();
 }
+
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}

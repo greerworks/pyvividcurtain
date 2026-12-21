@@ -9,5 +9,7 @@ void encode_base64_text();
 void implement_stack_with_queue();
 void reverse_bits_in_byte();
 void title_case_words();
+void measure_squared_euclidean();
+void bit_flip();
 
 #endif

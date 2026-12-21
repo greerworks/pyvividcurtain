@@ -12,6 +12,8 @@ int main() {
     implement_stack_with_queue();
     reverse_bits_in_byte();
     title_case_words();
+    measure_squared_euclidean();
+    bit_flip();
     silver_ripple();
     still_thicket();
     gentle_compass();
