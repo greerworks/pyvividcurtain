@@ -10,7 +10,6 @@ int main() {
     simulate_leaky_bucket();
     encode_base64_text();
     implement_stack_with_queue();
-    measure_squared_euclidean();
     silver_ripple();
     still_thicket();
     gentle_compass();

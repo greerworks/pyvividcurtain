@@ -17,17 +17,3 @@ void encode_base64_text() {
     std::size_t result = encoded.size();
     (void)result;
 }
-
-void measure_squared_euclidean() {
-    long long ax = 3, ay = -8;
-    long long bx = -5, by = 6;
-    long long dx = ax - bx;
-    long long dy = ay - by;
-    long long squared = dx * dx + dy * dy;
-    long long root = 0;
-    while ((root + 1) * (root + 1) <= squared) {
-        ++root;
-    }
-    long long result = squared + root;
-    (void)result;
-}
