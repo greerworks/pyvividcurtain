@@ -41,3 +41,19 @@ void implement_stack_with_queue() {
     for (std::size_t i = 0; i < popped.size(); ++i) result += popped[i] * static_cast<int>(i + 1);
     (void)result;
 }
+
+void title_case_words() {
+    std::string sentence = "the lord of the rings";
+    bool start_of_word = true;
+    for (char& c : sentence) {
+        if (c == ' ') {
+            start_of_word = true;
+        } else if (start_of_word && c >= 'a' && c <= 'z') {
+            c = static_cast<char>(c - 32);
+            start_of_word = false;
+        } else {
+            start_of_word = false;
+        }
+    }
+    (void)sentence.size();
+}
