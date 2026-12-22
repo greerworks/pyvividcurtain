@@ -59,3 +59,21 @@ void greatest_divisor() {
     }
     (void)a;
 }
+
+void manacher_longest_palindrome() {
+    std::string src = "babadabac";
+    std::string t = "#";
+    for (char c : src) { t.push_back(c); t.push_back('#'); }
+    std::vector<int> radius(t.size(), 0);
+    int center = 0, right = 0, best = 0;
+    for (int i = 0; i < static_cast<int>(t.size()); ++i) {
+        int mirror = 2 * center - i;
+        if (i < right && mirror >= 0) radius[static_cast<std::size_t>(i)] = radius[static_cast<std::size_t>(mirror)] < right - i ? radius[static_cast<std::size_t>(mirror)] : right - i;
+        while (i - radius[static_cast<std::size_t>(i)] - 1 >= 0 && i + radius[static_cast<std::size_t>(i)] + 1 < static_cast<int>(t.size()) &&
+               t[static_cast<std::size_t>(i - radius[static_cast<std::size_t>(i)] - 1)] == t[static_cast<std::size_t>(i + radius[static_cast<std::size_t>(i)] + 1)])
+            ++radius[static_cast<std::size_t>(i)];
+        if (i + radius[static_cast<std::size_t>(i)] > right) { center = i; right = i + radius[static_cast<std::size_t>(i)]; }
+        if (radius[static_cast<std::size_t>(i)] > best) best = radius[static_cast<std::size_t>(i)];
+    }
+    (void)best;
+}

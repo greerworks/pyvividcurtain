@@ -82,3 +82,12 @@ void reverse_bits_in_byte() {
     unsigned int result = reversed;
     (void)result;
 }
+
+void count_unique_grid_paths() {
+    const int rows = 6, cols = 5;
+    std::vector<std::vector<long long>> dp(rows, std::vector<long long>(cols, 1));
+    for (int r = 1; r < rows; ++r)
+        for (int c = 1; c < cols; ++c) dp[r][c] = dp[r - 1][c] + dp[r][c - 1];
+    long long result = dp[rows - 1][cols - 1];
+    (void)result;
+}

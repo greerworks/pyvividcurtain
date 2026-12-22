@@ -17,6 +17,8 @@ int main() {
     decode_balanced_ternary();
     reverse_bits_in_byte();
     greatest_divisor();
+    count_unique_grid_paths();
+    manacher_longest_palindrome();
     silver_ripple();
     still_thicket();
     gentle_compass();
