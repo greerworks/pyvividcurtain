@@ -42,34 +42,33 @@ void implement_stack_with_queue() {
     (void)result;
 }
 
-void title_case_words() {
-    std::string sentence = "the lord of the rings";
-    bool start_of_word = true;
-    for (char& c : sentence) {
-        if (c == ' ') {
-            start_of_word = true;
-        } else if (start_of_word && c >= 'a' && c <= 'z') {
-            c = static_cast<char>(c - 32);
-            start_of_word = false;
-        } else {
-            start_of_word = false;
-        }
+void measure_squared_euclidean() {
+    long long ax = 3, ay = -8;
+    long long bx = -5, by = 6;
+    long long dx = ax - bx;
+    long long dy = ay - by;
+    long long squared = dx * dx + dy * dy;
+    long long root = 0;
+    while ((root + 1) * (root + 1) <= squared) {
+        ++root;
     }
-    (void)sentence.size();
+    long long result = squared + root;
+    (void)result;
 }
 
-void bit_flip() {
-    unsigned int n = 0b1100u;
-    unsigned int flipped = n ^ 0b1111u;
-    (void)flipped;
-}
-
-void decode_balanced_ternary() {
-    std::string repr = "+-0+-+";
-    long long value = 0;
-    for (char c : repr) {
-        int trit = (c == '+') ? 1 : (c == '-' ? -1 : 0);
-        value = value * 3 + trit;
+void sum_spiral_traversal() {
+    std::vector<std::vector<int>> m = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
+    int top = 0, bottom = 2, left = 0, right = 3;
+    long long weighted = 0;
+    int order = 1;
+    while (top <= bottom && left <= right) {
+        for (int c = left; c <= right; ++c) weighted += m[top][c] * order++;
+        top++;
+        for (int r = top; r <= bottom; ++r) weighted += m[r][right] * order++;
+        right--;
+        if (top <= bottom) { for (int c = right; c >= left; --c) weighted += m[bottom][c] * order++; bottom--; }
+        if (left <= right) { for (int r = bottom; r >= top; --r) weighted += m[r][left] * order++; left++; }
     }
-    (void)value;
+    long long result = weighted;
+    (void)result;
 }
