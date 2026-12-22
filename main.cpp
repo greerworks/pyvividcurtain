@@ -15,6 +15,8 @@ int main() {
     bit_flip();
     sum_spiral_traversal();
     decode_balanced_ternary();
+    reverse_bits_in_byte();
+    greatest_divisor();
     silver_ripple();
     still_thicket();
     gentle_compass();

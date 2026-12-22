@@ -49,3 +49,13 @@ void decode_balanced_ternary() {
     }
     (void)value;
 }
+
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
