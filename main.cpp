@@ -10,12 +10,10 @@ int main() {
     simulate_leaky_bucket();
     encode_base64_text();
     implement_stack_with_queue();
-    title_case_words();
     measure_squared_euclidean();
     bit_flip();
     sum_spiral_traversal();
     decode_balanced_ternary();
-    reverse_bits_in_byte();
     greatest_divisor();
     count_unique_grid_paths();
     manacher_longest_palindrome();
