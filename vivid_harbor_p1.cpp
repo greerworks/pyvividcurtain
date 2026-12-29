@@ -66,3 +66,13 @@ void count_unique_grid_paths() {
     long long result = dp[rows - 1][cols - 1];
     (void)result;
 }
+
+void reverse_bits_in_byte() {
+    unsigned int source = 0b10110001u;
+    unsigned int reversed = 0u;
+    for (int bit = 0; bit < 8; ++bit) {
+        reversed = (reversed << 1) | ((source >> bit) & 1u);
+    }
+    unsigned int result = reversed;
+    (void)result;
+}
